@@ -11,7 +11,7 @@ This is a sensitive subject. The people in these counts are a small population o
 
 ## Status
 
-Steps 1–3 (Bronze, reconciliation gate, finding) are done. The chart is not built yet.
+Steps 1–3 (Bronze, reconciliation gate, finding) are done, and the three article charts are built in notebook 04. The 30% target line on chart 3 is held back until NHS England confirms the March 2024 baseline value.
 
 ## Layout
 
@@ -22,6 +22,8 @@ bronze/MANIFEST_2026-11-19.csv  SHA-256 and size for every Bronze file
 notebooks/01_bronze_manifest.ipynb      I re-verify every checksum before reading anything
 notebooks/02_reconciliation_gate.ipynb  I rebuild the published headlines exactly, then write Silver
 notebooks/03_finding.ipynb              the same-month comparison, the ambition's baseline, revisions
+notebooks/04_charts.ipynb               the three article charts, with alt text, read only from Silver
+charts/                                 PNG exports for Medium, with alt text files
 silver/*.parquet                        long tables with a status column for every cell
 ```
 
