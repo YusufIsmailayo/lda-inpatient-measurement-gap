@@ -11,13 +11,14 @@ This is a sensitive subject. The people in these counts are a small population o
 
 ## Status
 
-Steps 1–3 (Bronze, reconciliation gate, finding) are done, and the three article charts are built in notebook 04. The 30% target line on chart 3 is held back until NHS England confirms the March 2024 baseline value.
+Steps 1–3 (Bronze, reconciliation gate, finding) are done, and the three article charts are built in notebook 04. The March 2024 baseline is confirmed against the table attached to UK Parliament written question 128116, and chart 3 shows the 30% level.
 
 ## Layout
 
 ```
 bronze/2026-11-19/            raw files from NHS England's 19 November 2026 release, unmodified
 bronze/2026-11-19/captures/   page excerpts and dashboard screenshots I captured on 28 November 2026
+bronze/2026-11-19/external/   the baseline table attached to written question 128116 (I read only its England row)
 bronze/MANIFEST_2026-11-19.csv  SHA-256 and size for every Bronze file
 notebooks/01_bronze_manifest.ipynb      I re-verify every checksum before reading anything
 notebooks/02_reconciliation_gate.ipynb  I rebuild the published headlines exactly, then write Silver
