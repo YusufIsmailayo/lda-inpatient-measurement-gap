@@ -1,5 +1,7 @@
 # The target is measured against the smaller count
 
+Article: [Same Month. Same Question. Three Answers.](https://pub.towardsai.net/same-month-same-question-three-answers-6f98837c46f0) (Towards AI on Medium, December 2026)
+
 This is a verification pipeline for a measurement question. England counts people with a learning disability and autistic people in mental health hospitals in two collections:
 
 - **Assuring Transformation (AT)**, a commissioner return that counts people.
@@ -11,7 +13,7 @@ This is a sensitive subject. The people in these counts are a small population o
 
 ## Status
 
-Steps 1–3 (Bronze, reconciliation gate, finding) are done, and the three article charts are built in notebook 04. The March 2024 baseline is confirmed against the table attached to UK Parliament written question 128116, and chart 3 shows the 30% level.
+Published. Steps 1–3 (Bronze, reconciliation gate, finding) are done, and the three article charts are built in notebook 04. The March 2024 baseline is confirmed against the table attached to UK Parliament written question 128116, and chart 3 shows the 30% level.
 
 ## Layout
 
